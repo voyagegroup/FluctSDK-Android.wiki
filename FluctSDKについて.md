@@ -1,0 +1,44 @@
+## 概要
+
+### 動作開発環境
+* 開発環境
+  * Android Studio 1.0 以降
+* 対象OS
+  * Android レベル 9 (Gingerbread) 以降
+
+### パッケージ内容
+```
+├── m2/repository/jp/fluct/FluctSDK（FluctSDK本体）
+├── LICENSE （SDKのライセンス）
+├── README.md （SDKの更新情報）
+└── SampleApp （FluctSDKサンプルプロジェクト）
+```
+
+### バナー広告について
+
+Webで一般的なバナー型の広告を表示します。
+標準サイズは 320 x 50 (dp)です。
+<div align="center">
+<img src="img/banner.png" />
+</div>
+
+
+### バナー広告の拡大機能について
+バナー広告をレイアウトのサイズに合わせて拡大します。
+
+#### ポートレート
+<div align="center">
+<img src="img/smart-banner-portrait.png" />
+</div>
+
+#### ランドスケープ
+<div align="center">
+<img src="img/smart-banner-landscape.png" />
+</div>
+
+### インタースティシャル広告について
+
+アプリケーションの画面全体を覆うように表示する広告です。
+<div align="center">
+<img src="img/interstitial.png" />
+</div>
