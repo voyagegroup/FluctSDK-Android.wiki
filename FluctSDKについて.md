@@ -4,7 +4,7 @@
 * 開発環境
   * Android Studio 1.0 以降
 * 対象OS
-  * Android レベル 9 (Gingerbread) 以降
+  * Android レベル 14 (Ice Cream Sandwich) 以降
 
 ### パッケージ内容
 ```

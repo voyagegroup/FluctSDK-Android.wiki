@@ -22,5 +22,5 @@ FluctSDKでは下記情報を取得し、アプリ利用者に適切な広告を
 | 4 | Google 広告追跡制限フラグ    | アプリ Google 設定 の 広告 > 広告のパーソナライズをオプトアウトするになります。
 | 5 | Google 広告 ID<br>(Google Advertising ID)   | アプリ Google 設定 の 広告 > 広告 ID になります。
 
-※ Google 広告 ID が使用される条件は、 Android OS が 2.3 以上、 Google Play バージョン 4.0 以上、 Google Play サービス が有効、広告追跡制限をしていない場合となります。  
-※ 取得情報の取り扱いについては、弊社のプライバシーポリシー (http://corp.fluct.jp/privacy/) を参照してください。
+※ Google 広告 ID につきましての技術詳細は、[GooglePlayデベロッパーポリシー](https://play.google.com/intl/ja_ALL/about/monetization-ads/ads/ad-id/)を参照してください。  
+※ 取得情報の取り扱いについては、弊社の[プライバシーポリシー](http://corp.fluct.jp/privacy/)を参照してください。
