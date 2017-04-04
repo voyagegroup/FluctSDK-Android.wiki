@@ -11,7 +11,9 @@
 ├── m2/repository/jp/fluct/FluctSDK（FluctSDK本体）
 ├── LICENSE （SDKのライセンス）
 ├── README.md （SDKの更新情報）
-└── SampleApp （FluctSDKサンプルプロジェクト）
+└── SampleApp (FluctSDKサンプルアプリ)
+    ├── java  (java言語のプロジェクト)
+    └── kotlin (Kotlin言語のプロジェクト)
 ```
 
 ### バナー広告について
