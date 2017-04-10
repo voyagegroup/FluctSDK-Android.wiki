@@ -1,13 +1,13 @@
 ## 概要
 
-本手順書はAdMobメディエーションにおいて、AdMobカスタムイベントを利用してFluctの広告を表示するためのものとなります。  
+本手順書はAdMobメディエーションにおいて、  
+AdMobカスタムイベントを利用してFluctの広告を表示するためのものとなります。  
 AdMobカスタムイベントの導入ガイドと合わせてご参照ください。
 
 [AdMob カスタムイベント導入ガイド](https://developers.google.com/mobile-ads-sdk/docs/admob/android/custom-events?hl=ja)
 
 ※本実装では広告クリック数はAdMob管理画面には反映されません  
 (インプレッション数は連携されます)
-
 
 ## 前提条件
 
@@ -20,24 +20,17 @@ FluctSDKの導入ができていない場合は、[SDKの導入方法](https://g
 
 ## 導入手順
 
-### ステップ 1：アプリへ FluctSDKAdMobAdapter.jar を追加する
+### ステップ 1：アプリへ FluctSDKAdMobAdapter を追加する
 
-1. プロジェクト内の app/libs に FluctSDKAdMobAdapter.jar を追加する
-  <div align="center">
-  <img src="img/folder_mediation.png" />
-  </div>
-
-2. app/build.gradle に jarファイル 読み込み処理を追加する
-
-```xml
+build.gradle 内の dependencies に FluctSDKAdMobAdapter を追加してください。 
+```gradle
 dependencies {
-    // libs内のjarファイルを読み込む
-    compile fileTree(dir: 'libs', include: ['*.jar'])
-
-    ...    
+    ...
+    // FluctSDKAdMobAdapter
+    compile 'jp.fluct:FluctSDKAdMobAdapter:+'
+    ...
 }
 ```
-
 
 ### ステップ 2：AdMobのカスタムイベントを作成する
 
@@ -52,7 +45,7 @@ AdMob管理画面にてカスタムイベントを作成し、下記項目を設
 有効CPMの値を配信したい比率に合わせて設定してください。
 
 
-## ステップ 3：広告の表示確認をする
+### ステップ 3：広告の表示確認をする
 
 AdMobの仕様に沿って広告表示処理を行ってください。  
 ステップ2で設定した有効CPMの値に応じた比率で、Fluctの広告が表示されるようになります。
