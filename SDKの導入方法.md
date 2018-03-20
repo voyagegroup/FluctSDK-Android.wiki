@@ -12,28 +12,23 @@ repositories {
 dependencies {
     ...
     // FluctSDK
-    compile 'jp.fluct:FluctSDK:+'
+    implementation 'jp.fluct:FluctSDK:4.4.0'
+
     // Google play services - base
-    compile 'com.google.android.gms:play-services-base:+'
-    ...
+    implementation 'com.google.android.gms:play-services-base:11.8.0'
 }
 ```
-上記の記述ですと最新バージョンを使用するようになっていますが、バージョン番号を固定指定(例:4.0.0)にしてもらうと、問題発生時にサポートしやすくなります。
 
 ## app/src/main/AndroidManifest.xml へ追加
-FluctSDK を使用する上で必要な uses-permission と Google play services version を追加します。
+FluctSDK を使用する上で必要な uses-permission を追加します。
+
 ```xml
 <manifest
     ...
     <!-- FluctSDK using permission -->
     <uses-permission android:name="android.permission.INTERNET"/>
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
-
-    <application
-        ...
-        <!-- Required Google play services definition for using FluctSDK -->
-        <meta-data android:name="com.google.android.gms.version"
-                   android:value="@integer/google_play_services_version"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="18" />
 ```
 
 ## メディアID
@@ -58,11 +53,17 @@ FluctSDK を使用する上で必要な uses-permission と Google play services
 
 #### AndroidManifest.xml で定義する方法
 こちらは任意の実装となります。
+
 ```xml
 <application
     ...
     <meta-data android:name="FLUCT_MEDIA_ID" android:value="メディアID"/>
 ```
+
+## グループID / ユニットID
+
+動画リワード広告を表示する際には、弊社システムで貴社アプリ広告枠を識別するため発行される **グループ ID** 及び **ユニットID** が必要となります。<br>
+貴社アプリ広告枠毎の **グループ ID** 及び **ユニットID** は弊社担当営業にお問い合わせください。<br>
 
 ---
 ## LICENSE

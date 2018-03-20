@@ -4,7 +4,7 @@
 * 開発環境
   * Android Studio 1.0 以降
 * 対象OS
-  * Android レベル 14 (Ice Cream Sandwich) 以降
+  * Android レベル 16 (Jelly Bean) 以降
 
 ### パッケージ内容
 ```
@@ -44,3 +44,8 @@ Webで一般的なバナー型の広告を表示します。
 <div align="center">
 <img src="img/interstitial.png" />
 </div>
+
+### 動画リワード広告について
+
+アプリ内で使用可能なアイテムやポイントをユーザーに付与する代わりに、約15〜30秒の動画広告を表示します。
+
