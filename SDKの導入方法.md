@@ -12,10 +12,11 @@ repositories {
 dependencies {
     ...
     // FluctSDK
-    implementation 'jp.fluct:FluctSDK:4.5.2'
+    implementation 'jp.fluct:FluctSDK:4.6.0'
 
-    // Google play services - base
-    implementation 'com.google.android.gms:play-services-base:11.8.0'
+    // Google play services
+    implementation 'com.google.android.gms:play-services-base:15.0.1'
+    implementation 'com.google.android.gms:play-services-ads-identifier:15.0.1'
 }
 ```
 
@@ -62,7 +63,7 @@ FluctSDK を使用する上で必要な uses-permission を追加します。
 
 ## グループID / ユニットID
 
-動画リワード広告を表示する際には、弊社システムで貴社アプリ広告枠を識別するため発行される **グループ ID** 及び **ユニットID** が必要となります。<br>
+ネイティブ広告及び動画リワード広告を表示する際には、弊社システムで貴社アプリ広告枠を識別するため発行される **グループ ID** 及び **ユニットID** が必要となります。<br>
 貴社アプリ広告枠毎の **グループ ID** 及び **ユニットID** は弊社担当営業にお問い合わせください。<br>
 
 ---
