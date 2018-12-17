@@ -15,8 +15,8 @@ dependencies {
     implementation 'jp.fluct:FluctSDK:4.9.0'
 
     // Google play services
-    implementation 'com.google.android.gms:play-services-base:15.0.1'
-    implementation 'com.google.android.gms:play-services-ads-identifier:15.0.1'
+    implementation 'com.google.android.gms:play-services-base:16.0.1'
+    implementation 'com.google.android.gms:play-services-ads-identifier:16.0.0'
 }
 ```
 
