@@ -4,6 +4,11 @@
 
 [SDKの導入方法](SDKの導入方法)を参照してください
 
+## 動画リワード広告の導入
+
+[動画リワード広告の導入方法](動画リワード広告の導入方法)を参照してください。  
+動画リワード広告と動画インタースティシャル広告どちらの場合も必要です。
+
 ## Google Mobile Ads SDKのインストール
 
 ### AdMob
@@ -20,7 +25,7 @@
 
 ```groovy
 dependencies {
-    implementation 'jp.fluct.mediation.gma:gma-mediation:1.0.0'
+    implementation 'jp.fluct.mediation.gma:gma-mediation:1.1.0'
 }
 ```
 
