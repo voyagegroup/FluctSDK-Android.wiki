@@ -1,5 +1,11 @@
 # Google Mobile Ads SDKのカスタムイベントクラスの導入方法
 
+## 実装サンプル
+
+本記事における実装内容のサンプルは、下記リポジトリを参照してください。
+
+- https://github.com/voyagegroup/GMA-Mediation-FluctSDK-Android
+
 ## FluctSDKのインストール
 
 [SDKの導入方法](SDKの導入方法)を参照してください
@@ -25,7 +31,7 @@
 
 ```groovy
 dependencies {
-    implementation 'jp.fluct.mediation.gma:gma-mediation:1.2.0'
+    implementation 'jp.fluct.mediation.gma:gma-mediation:1.3.0'
 }
 ```
 
@@ -70,6 +76,101 @@ Google Mobile Ads SDKのインタースティシャル広告の実装方法は�
 #### Google Ad Manager
 
 [Interstitial Ads  |  Mobile Ads SDK for Android  |  Google Developers](https://developers.google.com/ad-manager/mobile-ads-sdk/android/interstitial)
+
+### 子供向けアプリの取り扱い
+
+子供向けの配信に関する配慮が必要な場合、各項目を有効にすることで適切な広告配信を行うことができます。  
+詳細は [子供向けアプリの取り扱い](子供向けアプリの取り扱い) を参照してください。
+
+#### tagForChildDirectedTreatment
+
+Google Mobile Ads向けに実装されている場合、FluctSDKにも設定されます。
+
+##### 動画リワード
+
+```java
+PublisherAdRequest.Builder builder = new PublisherAdRequest.Builder();
+
+builder.tagForChildDirectedTreatment(true);
+
+PublisherAdRequest request = builder.build();
+```
+
+##### 動画インタースティシャル
+
+
+```java
+AdRequest.Builder builder = new AdRequest.Builder();
+
+builder.tagForChildDirectedTreatment(true);
+
+AdRequest request = builder.build();
+```
+
+#### tag_for_under_age_of_consent
+
+`AdMobAdapter`向けの実装に加え、下記コードを記述してください。
+
+##### 動画リワード
+
+```java
+PublisherAdRequest.Builder builder = new PublisherAdRequest.Builder();
+
+Bundle fluctExtras = new Bundle();
+fluctExtras.putBoolean("is_under_age_of_consent", true);
+
+builder.addCustomEventExtrasBundle(FluctMediationRewardedVideoAdAdapter.class, fluctExtras);
+
+PublisherAdRequest request = builder.build();
+```
+
+##### 動画インタースティシャル
+
+```java
+AdRequest.Builder builder = new AdRequest.Builder();
+
+Bundle fluctExtras = new Bundle();
+fluctExtras.putBoolean("is_under_age_of_consent", true);
+
+builder.addCustomEventExtrasBundle(FluctMediationInterstitialAdAdapter.class, fluctExtras);
+
+AdRequest request = builder.build();
+```
+
+#### max_ad_content_rating
+
+- `for_everyone`
+- `less_than_13`
+- `less_than_15`
+
+上記いずれかを設定することができます。[子供向けの配信に関する設定](子供向けアプリの取り扱い)が有効な場合、適切な値が自動で設定されます。  
+`AdMobAdapter`向けの実装に加え、下記コードを記述してください。
+
+##### 動画リワード
+
+```java
+PublisherAdRequest.Builder builder = new PublisherAdRequest.Builder();
+
+Bundle fluctExtras = new Bundle();
+fluctExtras.putString("max_ad_content_rating", "for_everyone");
+
+builder.addCustomEventExtrasBundle(FluctMediationRewardedVideoAdAdapter.class, fluctExtras);
+
+PublisherAdRequest request = builder.build();
+```
+
+##### 動画インタースティシャル
+
+```java
+AdRequest.Builder builder = new AdRequest.Builder();
+
+Bundle fluctExtras = new Bundle();
+fluctExtras.putString("max_ad_content_rating", "for_everyone");
+
+builder.addCustomEventExtrasBundle(FluctMediationInterstitialAdAdapter.class, fluctExtras);
+
+AdRequest request = builder.build();
+```
 
 ### 注意事項
 

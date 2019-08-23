@@ -12,7 +12,7 @@ repositories {
 dependencies {
     ...
     // FluctSDK
-    implementation 'jp.fluct:FluctSDK:5.6.0'
+    implementation 'jp.fluct:FluctSDK:5.7.0'
 
     // Google play services
     implementation 'com.google.android.gms:play-services-base:16.0.1'
