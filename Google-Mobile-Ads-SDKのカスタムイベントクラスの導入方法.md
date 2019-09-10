@@ -31,15 +31,18 @@
 
 ```groovy
 dependencies {
-    implementation 'jp.fluct.mediation.gma:gma-mediation:1.3.0'
+    implementation 'jp.fluct.mediation.gma:gma-mediation:1.4.0'
 }
 ```
 
 ## 実装方法
 
-
-
 ### 動画リワード
+
+
+
+<details>
+<summary>貴社Google Ad Managerアカウントにて直接設定を行う場合</summary>
 
 貴社アプリ広告枠毎の **グループID** 及び **ユニットID** は弊社担当営業にお問い合わせください。
 
@@ -48,6 +51,9 @@ dependencies {
 | クラス名 | `jp.fluct.mediation.gma.FluctMediationRewardedVideoAdAdapter` |
 | パラメータ | `グループID,ユニットID` |
 
+</details>
+
+貴社アプリ広告枠毎の **広告ユニットID** (Ad Unit ID) は弊社担当営業にお問い合わせください。  
 Google Mobile Ads SDKの動画リワードの実装方法は下記のリンクを参照ください。
 
 #### AdMob
@@ -60,6 +66,9 @@ Google Mobile Ads SDKの動画リワードの実装方法は下記のリンク�
 
 ### 動画インタースティシャル
 
+<details>
+<summary>貴社Google Ad Managerアカウントにて直接設定を行う場合</summary>
+
 貴社アプリ広告枠毎の **グループID** 及び **ユニットID** は弊社担当営業にお問い合わせください。
 
 | 設定項目 | 入力内容 |
@@ -67,6 +76,9 @@ Google Mobile Ads SDKの動画リワードの実装方法は下記のリンク�
 | クラス名 | `jp.fluct.mediation.gma.FluctMediationInterstitialAdAdapter` |
 | パラメータ | `グループID,ユニットID` |
 
+</details>
+
+貴社アプリ広告枠毎の **広告ユニットID** (Ad Unit ID) は弊社担当営業にお問い合わせください。  
 Google Mobile Ads SDKのインタースティシャル広告の実装方法は下記のリンクを参照ください。
 
 #### AdMob
