@@ -5,6 +5,7 @@
 本記事における実装内容のサンプルは、下記リポジトリを参照してください。
 
 - https://github.com/voyagegroup/GMA-Mediation-FluctSDK-Android
+- https://github.com/voyagegroup/GMA-Mediation-FluctSDK-Android-DynamicCodeLoading
 
 ## FluctSDKのインストール
 
@@ -31,7 +32,7 @@
 
 ```groovy
 dependencies {
-    implementation 'jp.fluct.mediation.gma:gma-mediation:1.5.0'
+    implementation 'jp.fluct.mediation.gma:gma-mediation:1.5.1'
 }
 ```
 
@@ -55,6 +56,8 @@ dependencies {
 
 貴社アプリ広告枠毎の **広告ユニットID** (Ad Unit ID) は弊社担当営業にお問い合わせください。  
 Google Mobile Ads SDKの動画リワードの実装方法は下記のリンクを参照ください。
+
+なお、`RewardedVideoAd`インスタンス取得時のContextには現在のActivityを設定してください。
 
 #### AdMob
 
@@ -80,6 +83,8 @@ Google Mobile Ads SDKの動画リワードの実装方法は下記のリンク�
 
 貴社アプリ広告枠毎の **広告ユニットID** (Ad Unit ID) は弊社担当営業にお問い合わせください。  
 Google Mobile Ads SDKのインタースティシャル広告の実装方法は下記のリンクを参照ください。
+
+なお、`InterstitialAd`インスタンス生成時のContextには現在のActivityを設定してください。
 
 #### AdMob
 
