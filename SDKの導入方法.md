@@ -12,7 +12,7 @@ repositories {
 dependencies {
     ...
     // FluctSDK
-    implementation 'jp.fluct:FluctSDK:5.10.0'
+    implementation 'jp.fluct:FluctSDK:5.11.0'
 
     // Google play services
     implementation 'com.google.android.gms:play-services-base:16.0.1'
@@ -48,6 +48,5 @@ FluctSDK を使用する上で必要な uses-permission を追加します。
     <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="18" />
 ```
 
----
 ## LICENSE
 Copyright fluct, Inc. All rights reserved.

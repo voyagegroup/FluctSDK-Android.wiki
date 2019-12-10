@@ -32,7 +32,7 @@
 
 ```groovy
 dependencies {
-    implementation 'jp.fluct.mediation.gma:gma-mediation:1.6.0'
+    implementation 'jp.fluct.mediation.gma:gma-mediation:1.7.0'
 }
 ```
 
