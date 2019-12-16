@@ -1,28 +1,4 @@
-
-## FluctSDKのインストール
-
-[SDKの導入方法](SDKの導入方法)を参照してください
-
-## 動画リワード広告の導入
-
-[動画リワード広告の導入方法](動画リワード広告の導入方法)を参照してください。  
-
-## MoPub SDKを追加する
-
-[Get Started with the MoPub SDK for Android | MoPub Android SDK | MoPub Developers](https://developers.mopub.com/publishers/android/get-started/)を参照してください。
-
-## アダプターのインストール
-
-```groovy
-dependencies {
-    implementation 'jp.fluct.mediation.mopub:mopub-adapter:1.0.0'
-}
-```
-
-## 実装方法
-
-先んじてNetworkの設定が必要になります。
-[MoPubのNetworkにfluctを追加する方法](MoPubのNetworkにfluctを追加する方法)を参照してください。
+## 動画リワードの表示
 
 ### 広告表示
 
