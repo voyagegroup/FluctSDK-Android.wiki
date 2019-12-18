@@ -35,6 +35,8 @@ GroupIDとUnitIDは弊社担当営業にお問い合わせください。
 | 種別 | format | Custom event class | Custom event class data |
 |:-----|:-------|:------------------:|:-----------------------:|
 | 動画リワード | Rewarded video | jp.fluct.mediation.mopub.FluctRewardedVideoCustomEvent | {"groupID": "グループID", "unitID": "ユニットID"} |
+| バナー | Banner | jp.fluct.mediation.mopub.FluctBannerCustomEvent | {"groupID": "グループID", "unitID": "ユニットID"} |
+| レクタングル | Medium Rectangle | jp.fluct.mediation.mopub.FluctBannerCustomEvent | {"groupID": "グループID", "unitID": "ユニットID"} |
 
 上記の設定でNetworkの作成は完了です。
 
