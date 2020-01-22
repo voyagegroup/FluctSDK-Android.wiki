@@ -9,7 +9,7 @@ Google Ad Managerをご利用の場合、[Get Started  |  Mobile Ads SDK for A
 ```groovy
 dependencies {
     ⋮
-    implementation 'jp.fluct.mediation.gma:gma-mediation:6.1.1'
+    implementation 'jp.fluct.mediation.gma:gma-mediation:6.2.0'
     ⋮
 }
 ```
