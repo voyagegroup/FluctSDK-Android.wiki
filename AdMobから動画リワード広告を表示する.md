@@ -43,23 +43,15 @@ PublisherAdRequest request = builder.build();
 
 #### tagForChildDirectedTreatment
 
-Google Mobile Ads (AdMob) 向けに実装されている場合、FluctSDKにも設定されます。
-
-```java
-PublisherAdRequest.Builder builder = new PublisherAdRequest.Builder();
-
-builder.tagForChildDirectedTreatment(true);
-
-PublisherAdRequest request = builder.build();
-```
+[こちら](https://developers.google.com/admob/android/targeting?hl=ja#child-directed_setting)をご参照ください。
 
 #### tag_for_under_age_of_consent
 
-動画リワードの場合、Google Mobile Ads (AdMob)の実装がFluctSDKにも設定されます。
+[こちら](https://developers.google.com/admob/android/targeting?hl=ja#users_under_the_age_of_consent)をご参照ください。
 
 #### max_ad_content_rating
-[子供向けの配信に関する設定](子供向けアプリの取り扱い)が有効な場合、適切な値が自動で設定されます。  
-動画リワードの場合、Google Mobile Ads (AdMob)の実装がFluctSDKにも設定されます。
+
+[こちら](https://developers.google.com/admob/android/targeting?hl=ja#ad_content_filtering)をご参照ください。
 
 ## 注意事項
 - `FluctMediationRewardedVideoAdAdapter`および`FluctMediationInterstitialAdAdapter`は`Google Mobile Ads SDK`の`17.2.0`を対象としています。

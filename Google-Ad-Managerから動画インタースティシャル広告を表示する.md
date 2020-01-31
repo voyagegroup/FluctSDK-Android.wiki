@@ -35,19 +35,11 @@ AdRequest request = builder.build();
 
 #### tagForChildDirectedTreatment
 
-Google Mobile Ads (AdMob) 向けに実装されている場合、FluctSDKにも設定されます。
+[こちら](https://developers.google.com/ad-manager/mobile-ads-sdk/android/targeting#child-directed_setting)をご参照ください。
 
-```java
-AdRequest.Builder builder = new AdRequest.Builder();
+#### tag_for_under_age_of_consent
 
-builder.tagForChildDirectedTreatment(true);
-
-AdRequest request = builder.build();
-```
-
-### tag_for_under_age_of_consent
-
-`AdMobAdapter`向けの実装に加え、下記コードを記述してください。  
+[こちら](https://developers.google.com/ad-manager/mobile-ads-sdk/android/targeting#users_under_the_age_of_consent)の実装に加え、以下の実装を行なってください。
 
 ```java
 AdRequest.Builder builder = new AdRequest.Builder();
@@ -56,22 +48,20 @@ Bundle fluctExtras = new Bundle();
 FluctAdRequestTargeting targeting = new FluctAdRequestTargeting();
 targeting.setIsUnderAgeOfConsent(true);
 fluctExtras.putParcelable("targeting", targeting);
-
 builder.addCustomEventExtrasBundle(FluctMediationInterstitialAdAdapter.class, fluctExtras);
 
 AdRequest request = builder.build();
 ```
 
-### max_ad_content_rating
-[子供向けの配信に関する設定](子供向けアプリの取り扱い)が有効な場合、適切な値が自動で設定されます。
-`AdMobAdapter`向けの実装に加え、下記コードを記述してください。
+#### max_ad_content_rating
+
+以下の実装を行なってください。
 
 ```java
 AdRequest.Builder builder = new AdRequest.Builder();
 
 Bundle fluctExtras = new Bundle();
 fluctExtras.putString("max_ad_content_rating", AdRequest.MAX_AD_CONTENT_RATING_G);
-
 builder.addCustomEventExtrasBundle(FluctMediationInterstitialAdAdapter.class, fluctExtras);
 
 AdRequest request = builder.build();
