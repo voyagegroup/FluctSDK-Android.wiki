@@ -32,7 +32,7 @@ repositories {
 ```groovy
 dependencies {
     ⋮
-    implementation 'jp.fluct:FluctSDK:7.0.1'
+    implementation 'jp.fluct:FluctSDK:7.1.0'
     implementation 'com.google.android.gms:play-services-base:16.0.1'
     implementation 'com.google.android.gms:play-services-ads-identifier:16.0.0'
     ⋮

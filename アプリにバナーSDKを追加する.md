@@ -5,7 +5,7 @@ FluctSDKの依存関係に加え、バナーSDKの依存関係を追加してく
 ```groovy
 dependencies {
     ⋮
-    implementation 'jp.fluct.fluctsdk:banner:7.0.1'
+    implementation 'jp.fluct.fluctsdk:banner:7.1.0'
     ⋮
 }
 ```
