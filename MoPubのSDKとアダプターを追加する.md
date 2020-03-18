@@ -7,6 +7,6 @@
 
 ```groovy
 dependencies {
-    implementation 'jp.fluct.mediation.mopub:mopub-adapter:7.3.0'
+    implementation 'jp.fluct.mediation.mopub:mopub-adapter:7.3.1'
 }
 ```
