@@ -34,38 +34,38 @@ repositories {
 dependencies {
     ⋮
     // region AppLovin
-    implementation 'com.applovin:applovin-sdk:9.9.0'
-    implementation 'jp.fluct.mediation:rewardedvideo-mediation-applovin:7.3.1'
+    implementation 'com.applovin:applovin-sdk:9.11.6'
+    implementation 'jp.fluct.mediation:rewardedvideo-mediation-applovin:7.3.2'
     // endregion
 
     // region maio
     implementation 'com.maio:android-sdk:1.1.10'
-    implementation 'jp.fluct.mediation:rewardedvideo-mediation-maio:7.3.1'
+    implementation 'jp.fluct.mediation:rewardedvideo-mediation-maio:7.3.2'
     // endregion
 
     // region nend
     implementation 'net.nend.android:nend-sdk:5.1.1'
-    implementation 'jp.fluct.mediation:rewardedvideo-mediation-nend:7.3.1'
+    implementation 'jp.fluct.mediation:rewardedvideo-mediation-nend:7.3.2'
     // endregion
 
     // region Unity Ads
     implementation 'com.unity3d.ads:unity-ads:3.3.0'
-    implementation 'jp.fluct.mediation:rewardedvideo-mediation-unityads:7.3.1'
+    implementation 'jp.fluct.mediation:rewardedvideo-mediation-unityads:7.3.2'
     // endregion
 
     // region AdColony
     implementation 'com.adcolony:sdk:4.1.0'
-    implementation 'jp.fluct.mediation:rewardedvideo-mediation-adcolony:7.3.1'
+    implementation 'jp.fluct.mediation:rewardedvideo-mediation-adcolony:7.3.2'
     // endregion
 
     // region Tapjoy
     implementation 'com.tapjoy:tapjoy-android-sdk:12.4.2@aar'
-    implementation 'jp.fluct.mediation:rewardedvideo-mediation-tapjoy:7.3.1'
+    implementation 'jp.fluct.mediation:rewardedvideo-mediation-tapjoy:7.3.2'
     // endregion
 
     // region AdCorsa
     implementation 'com.glossom:glossom-ads-android:2.0.0'
-    implementation 'jp.fluct.mediation:rewardedvideo-mediation-adcorsa:7.3.1'
+    implementation 'jp.fluct.mediation:rewardedvideo-mediation-adcorsa:7.3.2'
     // endregion
     ⋮
 }

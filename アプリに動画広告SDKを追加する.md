@@ -5,7 +5,7 @@ FluctSDKの依存関係に加え、動画広告SDKの依存関係を追加して
 ```groovy
 dependencies {
     ⋮
-    implementation 'jp.fluct.fluctsdk:fullscreen-ads:7.3.1'
+    implementation 'jp.fluct.fluctsdk:fullscreen-ads:7.3.2'
     ⋮
 }
 ```
