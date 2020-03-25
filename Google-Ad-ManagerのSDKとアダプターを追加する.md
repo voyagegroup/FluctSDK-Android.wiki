@@ -6,6 +6,6 @@
 
 ```groovy
 dependencies {
-    implementation 'jp.fluct.mediation.gma:gma-mediation:7.3.2'
+    implementation 'jp.fluct.mediation.gma:gma-mediation:7.3.3'
 }
 ```
